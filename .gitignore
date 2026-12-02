@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
+Thumbs.db
+
+# Third-party datasets are acquired separately, never redistributed here.
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+*.part

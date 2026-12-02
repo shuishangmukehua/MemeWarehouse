@@ -1,0 +1,4 @@
+interface:
+  display_name: "梗百科"
+  short_description: "离线检索中文网络梗、黑话和缩写，核对释义、出处及接梗用法"
+  default_prompt: "用 $memewiki 帮我查一下这句话里的梗是什么意思，并说明出处和用法。"
